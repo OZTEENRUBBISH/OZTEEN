@@ -168,3 +168,9 @@ footer a:hover{color:var(--gold)}
  .callbtn{padding:11px 16px}.logo{width:108px;height:26px}.bar{gap:8px}
 }
 @media(prefers-reduced-motion:reduce){.callbtn{animation:none}}
+.legal{max-width:760px}
+.legal h2{font-size:1.5rem;margin:40px 0 12px}
+.legal p{margin-bottom:14px}
+.legal ul{padding-left:1.3em;margin-bottom:14px}
+.legal li{margin-bottom:6px}
+.legal a{color:var(--c1)}
